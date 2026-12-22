@@ -13,7 +13,7 @@ image = (
     modal.Image.debian_slim(python_version="3.12")
     .pip_install(
         "torch>=2.6.0",
-        "transformers>=5.14.1",
+        "transformers>=5.25.0",
         "scikit-learn>=1.3.0",
         "sentencepiece>=0.1.99",
     )
